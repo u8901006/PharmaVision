@@ -1,0 +1,5 @@
+{
+  "name": "PharmaVision Count",
+  "description": "A precision pharmaceutical computer vision assistant for detecting and counting pills in images.",
+  "requestFramePermissions": []
+}
